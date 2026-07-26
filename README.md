@@ -6,8 +6,8 @@
 
 <img src = 'https://i.giphy.com/media/v1.Y2lkPTc5MGI3NjExa2Y5eW1mdWNuaHRxcW5vbnNjNnhueTQ3cmJwajVzcno4b2V2MHFiNyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/bGgsc5mWoryfgKBx1u/giphy.gif' alt = 'Awesome Matrix Code' align='right'/>
 
-[![Linkedin Badge](https://img.shields.io/badge/-eolaoye-blue?style=flat-square&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/eolaoye)](https://www.linkedin.com/in/eolaoye) 
-[![Gmail Badge](https://img.shields.io/badge/-emmanuelolaoye44@gmail.com-c14438?style=flat-square&logo=Gmail&logoColor=white&link=mailto:emmanuelolaoye44@gmail.com)](mailto:emmanuelolaoye44@gmail.com) 
+[![Linkedin Badge](https://img.shields.io/badge/-eolaoye-blue?style=flat-square&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/AmaugoOrji)](https://www.linkedin.com/in/AmaugoOrji) 
+[![Gmail Badge](https://img.shields.io/badge/-emmanuelolaoye44@gmail.com-c14438?style=flat-square&logo=Gmail&logoColor=white&link=mailto:ajorji.ao@gmail.com)](mailto:ajorji.ao@gmail.com) 
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=Emmanuelolaoye" alt="Emmanuelolaoye" /> </p>
 
