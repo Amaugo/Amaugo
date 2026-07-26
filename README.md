@@ -17,7 +17,7 @@
 * Cloud Computing
 * Machine Learning
 * Immersive Technology
-* Mobile Frontend Development
+* Mobile Application Development
 
 ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Emmanuelolaoye&size_weight=0.01&count_weight=0.7&layout=compact&theme=radical)
 
@@ -29,10 +29,12 @@
 <img src = 'https://github.com/MarikIshtar007/MarikIshtar007/blob/master/images/css.svg' width='30'/> 
  
  ## Technologies I Use
- <img src = 'https://github.com/user-attachments/assets/eaa4e106-01e7-478a-b2b9-ced5ef349446' alt='pycharm' width='30'/> <img src = 'https://github.com/user-attachments/assets/3feafdcc-6b51-41f9-817d-c080e5e99a9e' alt='IntelliJ' width='30'/> <img src = 'https://github.com/MarikIshtar007/MarikIshtar007/blob/master/images/flutter-logo.svg' width='30'/> 
- <img src = 'https://github.com/MarikIshtar007/MarikIshtar007/blob/master/images/django.svg' height='40'/> 
- <img src = 'https://github.com/MarikIshtar007/MarikIshtar007/blob/master/images/flask.png' width='30'/> 
- <img src = 'https://github.com/MarikIshtar007/MarikIshtar007/blob/master/images/git.svg' width='30'/> <img src='https://github.com/user-attachments/assets/73b00086-a507-4c25-8805-02ffe27e73ab' alt='OpenCV' width='30'/> <img src='https://github.com/user-attachments/assets/beeff728-16ed-4cf3-9417-42d05d3d0ff3' alt='OpenCV' width='35'/> <img src = 'https://github.com/user-attachments/assets/413596b5-e2eb-4996-84b8-d0115f1e7698' alt='vscode' width='30'/> 
+ <img src = 'https://github.com/user-attachments/assets/eaa4e106-01e7-478a-b2b9-ced5ef349446' alt='pycharm' width='30'/> <img src = 'https://github.com/user-attachments/assets/3feafdcc-6b51-41f9-817d-c080e5e99a9e' alt='IntelliJ' width='30'/> <img src = 'https://github.com/MarikIshtar007/MarikIshtar007/blob/master/images/android-studio.svg' width='30'/> 
+ <img src = 'https://github.com/MarikIshtar007/MarikIshtar007/blob/master/images/android.svg' height='40'/> 
+ <img src = 'https://github.com/MarikIshtar007/MarikIshtar007/blob/master/images/git.svg' width='30'/> 
+ <img src='https://github.com/user-attachments/assets/73b00086-a507-4c25-8805-02ffe27e73ab' alt='OpenCV' width='30'/> 
+ <img src='https://github.com/user-attachments/assets/beeff728-16ed-4cf3-9417-42d05d3d0ff3' alt='OpenCV' width='35'/> 
+ <img src = 'https://github.com/user-attachments/assets/413596b5-e2eb-4996-84b8-d0115f1e7698' alt='vscode' width='30'/> 
 
 
 
@@ -43,13 +45,14 @@
  ## Who am I?
  ```python
  class WhoAmI:
- 	user = 'Manny'
-		current_work = 'Writing code'
+ 	user = 'Amaugo'
+		current_work = 'IT Administration'
 		hobbies = [
-				'Boxing',
-				'Watching Anime',
+				'Playing Piano',
+				'Design and Architecture',
 				'Sci-Fi Movies'
-				'Being up all Night chasing next leetcode problem'
+				'DJing'
+				'*Insert coding pun here'
 			]
 	
 	def getCity():
@@ -57,12 +60,13 @@
 			return Colchester_Uk()
 
 		else:
-			return Clare_Ireland()
+			return Bracknell_Uk()
 	
 	def Ambitions():
-		LearnJapanese()
-		CreateTrainApp()
-		Complete100Problems()
+		Rank_on_Github_Leaderboards()
+		Create_MR_Product_Platform()
+		()
+		Some_Coding_Stuff()
 		# Assume any 10 awesome ambitions here at any time ;)
 	
  ```
