@@ -9,7 +9,7 @@
 [![Linkedin Badge](https://img.shields.io/badge/-eolaoye-blue?style=flat-square&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/AmaugoOrji)](https://www.linkedin.com/in/AmaugoOrji) 
 [![Gmail Badge](https://img.shields.io/badge/-emmanuelolaoye44@gmail.com-c14438?style=flat-square&logo=Gmail&logoColor=white&link=mailto:ajorji.ao@gmail.com)](mailto:ajorji.ao@gmail.com) 
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=Emmanuelolaoye" alt="Emmanuelolaoye" /> </p>
+<p align="left"> <img src="https://komarev.com/ghpvc/?username=Amaugo" alt="Amaugo" /> </p>
 
 <div style="text-align: right">Why do programmers prefer dark mode? Because light attracts bugs..... </div>
 
