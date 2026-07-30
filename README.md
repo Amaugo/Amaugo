@@ -6,8 +6,7 @@
 
 <img src = 'https://i.giphy.com/media/v1.Y2lkPTc5MGI3NjExa2Y5eW1mdWNuaHRxcW5vbnNjNnhueTQ3cmJwajVzcno4b2V2MHFiNyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/bGgsc5mWoryfgKBx1u/giphy.gif' alt = 'Awesome Matrix Code' align='right'/>
 
-[![Linkedin Badge](https://img.shields.io/badge/-eolaoye-blue?style=flat-square&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/AmaugoOrji)](https://www.linkedin.com/in/AmaugoOrji) 
-[![Gmail Badge](https://img.shields.io/badge/-emmanuelolaoye44@gmail.com-c14438?style=flat-square&logo=Gmail&logoColor=white&link=mailto:ajorji.ao@gmail.com)](mailto:ajorji.ao@gmail.com) 
+
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=Amaugo" alt="Amaugo" /> </p>
 
@@ -64,21 +63,21 @@
 	
 	def Ambitions():
 		Rank_on_Github_Leaderboards()
-		Create_MR_Product_Platform()
-		()
-		Some_Coding_Stuff()
+		Create_MR_Platform_for_Artists()
+		Bringing_XR_CLoser_to_Users()
+		Too_much_to _say_about_cloud_to_be_honest()
 		# Assume any 10 awesome ambitions here at any time ;)
 	
  ```
  
 ## Current Works
- * Breaking into Back-end Development !!
- * I'm currently working on 🚂 building ** a real-time Train Booking Mobile App using Flutter and Django ** and working up on polishing my skills  in **Competitive Programming**.
+ * Breaking into Cloud Engineering !!
+ * I'm currently working on 🚂 building ** a real-time world expanding app/platform for showcasing art and creative works**.
  * solving 100 leetcode problems
  
 ## Other Stuff
   - :octocat: [My Resume](https://rb.gy/0jpxc1)
 
-![Manny's github stats](https://github-readme-stats.vercel.app/api?username=EmmanuelOlaoye&show_icons=true&hide=[%22issues%22]&theme=radical)
+![Amaugo's github stats](https://github-readme-stats.vercel.app/api?username=Amaugo&show_icons=true&hide=[%22issues%22]&theme=radical)
  
  
